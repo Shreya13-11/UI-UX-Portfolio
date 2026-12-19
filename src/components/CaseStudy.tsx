@@ -96,7 +96,7 @@ export default function CaseStudy() {
         >
           <img
             src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&q=80&w=2000"
-            alt="Healthy Food Delivery App"
+            alt="Healthify Food Delivery App"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
@@ -440,7 +440,7 @@ export default function CaseStudy() {
             </h2>
 
             <p className="text-text-secondary leading-relaxed text-lg max-w-2xl mx-auto mb-8">
-              The Healthy Food Delivery App was designed to provide a simple
+              The Healthify Food Delivery App was designed to provide a simple
               and enjoyable food ordering experience. By focusing on usability,
               clean layout, and intuitive navigation, the design aims to make
               discovering and ordering healthy food quick and convenient for

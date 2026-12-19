@@ -6,7 +6,7 @@ import { useNavigate } from 'react-router-dom';
 const projects = [
   {
     id: 'healthy-app',
-    title: "Healthy – Food Delivery App",
+    title: "Healthify – Food Delivery App",
     category: "UI/UX Design • Mobile App",
     image:
       "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&q=80&w=800",

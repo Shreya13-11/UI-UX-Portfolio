@@ -48,7 +48,7 @@ export default function CaseStudy() {
           </p>
 
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-            Healthy – <span className="gradient-text">Food Delivery</span> App
+            Healthify – <span className="gradient-text">Food Delivery</span> App
           </h1>
 
           <p className="text-text-secondary text-xl leading-relaxed mb-8">
